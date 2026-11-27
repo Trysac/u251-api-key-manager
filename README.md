@@ -4,8 +4,10 @@ Issue, verify, rotate and revoke API keys with a scanner-friendly format, pepper
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-api-key-manager
+pip install "git+https://github.com/Trysac/u251-api-key-manager"
 ```
 
 ## Usage
